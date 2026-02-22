@@ -4,7 +4,7 @@ from telebot import types
 import json
 
 TOKEN = os.environ["8599659770:AAGE2Pci3J4S4MC5cEtx51hTdXvH01i1-fQ"]
-CHANNEL_ID = os.environ["testingyourass"]
+CHANNEL_ID = os.environ["holdurtits"]
 ADMIN_ID = int(os.environ["973823167"])
 
 USED_FILE = "used_users.json"
